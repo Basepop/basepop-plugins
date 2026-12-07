@@ -1,0 +1,20 @@
+{
+  "name": "basepop",
+  "interface": {
+    "displayName": "Basepop"
+  },
+  "plugins": [
+    {
+      "name": "basepop",
+      "source": {
+        "source": "local",
+        "path": "./plugins/basepop"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data & Analytics"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "basepop",
+  "owner": {
+    "name": "Basepop",
+    "email": "hello@basepop.app",
+    "url": "https://basepop.app"
+  },
+  "plugins": [
+    {
+      "name": "basepop",
+      "source": "./plugins/basepop",
+      "description": "Basepop's connector for your business's Shopify, Meta Ads and Google Ads numbers, with skills for reviewing a period, what Basepop's metrics mean, what Basepop's dimensions mean, building a dashboard, building metrics and dimensions, setting targets and setting up profit."
+    }
+  ]
+}
