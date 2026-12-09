@@ -1,7 +1,7 @@
 {
   "name": "basepop",
   "displayName": "Basepop",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "Basepop's connector for your business's Shopify, Meta Ads and Google Ads numbers, with skills for reviewing a period, explaining a change, what Basepop's metrics mean, what Basepop's dimensions mean, building a dashboard, building metrics and dimensions, setting targets and setting up profit.",
   "author": {
     "name": "Basepop",
@@ -17,6 +17,7 @@
     "meta-ads",
     "google-ads"
   ],
+  "icon": "./assets/logo.png",
   "supportUrl": "https://basepop.app/contact",
   "privacyPolicyUrl": "https://basepop.app/policies/privacy-policy",
   "termsOfServiceUrl": "https://basepop.app/policies/terms-of-service"
