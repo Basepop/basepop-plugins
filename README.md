@@ -13,7 +13,8 @@ Installing it asks you to sign in to Basepop. What the skills do is in [the plug
 
 ## What's here
 
-- `plugins/basepop/`: the plugin, in Claude's format (`.claude-plugin/plugin.json`, `.mcp.json`) and in OpenAI's portable format (`plugin.json`, `mcp.json`), with the same skills.
+- `plugins/basepop/`: the plugin in Claude's format (`.claude-plugin/plugin.json`, `.mcp.json`).
+- `agent-plugins/basepop/`: the same plugin, with the same skills, in the portable Agent Plugins format that ChatGPT and Codex read (`plugin.json`, `mcp.json`).
 - `.claude-plugin/marketplace.json`: the marketplace as Claude reads it.
 - `.agents/plugins/marketplace.json`: the marketplace as ChatGPT and Codex read it.
 

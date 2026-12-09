@@ -8,7 +8,7 @@
       "name": "basepop",
       "source": {
         "source": "local",
-        "path": "./plugins/basepop"
+        "path": "./agent-plugins/basepop"
       },
       "policy": {
         "installation": "AVAILABLE",

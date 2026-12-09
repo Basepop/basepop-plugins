@@ -17,6 +17,8 @@ Each skill holds the principles a professional analyst follows there, and reads 
 
 ## Connecting
 
+In Claude Code, install it with `/plugin install basepop --marketplace Basepop/basepop-plugins`.
+
 The plugin's connector is Basepop's MCP server at https://platform.basepop.app/mcp. Adding it asks you to sign in to Basepop and allow your AI app once. It can then read your companies' numbers and make the changes your role in Basepop allows, such as building a dashboard; the riskier ones, such as a change everyone with a share link would see, ask you first. You need a Basepop account: see https://basepop.app.
 
 ## Support

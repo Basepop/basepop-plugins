@@ -5,6 +5,7 @@
     "email": "hello@basepop.app",
     "url": "https://basepop.app"
   },
+  "description": "Basepop's plugin: its connector for a business's Shopify, Meta Ads and Google Ads numbers, and skills for working with them.",
   "plugins": [
     {
       "name": "basepop",
