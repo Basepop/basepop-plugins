@@ -24,5 +24,3 @@ The plugin's connector is Basepop's MCP server at https://platform.basepop.app/m
 ## Support
 
 Email hello@basepop.app or see https://basepop.app/contact. Privacy policy: https://basepop.app/policies/privacy-policy. Terms: https://basepop.app/policies/terms-of-service.
-
-This file is written by `pnpm mcp:plugin` in Basepop's repository, from the guides its MCP server serves; don't edit it here.
