@@ -6,7 +6,7 @@ description: "Reads and changes Profit setup in Basepop, the costs behind Profit
 # Setting up profit
 
 - Profit is only as right as the costs entered: read the setup before explaining a profit, and say which costs are estimates rather than real costs from Shopify.
-- A cost changes from a date or is corrected over every day it covered, and the two rewrite different days: ask the person which, and from which day, rather than picking for them.
+- A change counts for the months the person picks: this month and every month after it, earlier months each alone, or both. Ask which months, and where the new values come from, rather than picking for them.
 - Every amount is without VAT, in the company's currency; fixed costs leave out the ad spend Basepop already counts.
 
 For Basepop's current steps and how its tools take them, call the Basepop connector's `get_guide` tool with `guide: "setting_up_profit"` before you start, and use it as the reference for the tools' fields and behaviour.
